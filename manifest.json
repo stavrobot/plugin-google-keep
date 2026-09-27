@@ -1,6 +1,7 @@
 {
   "name": "google-keep",
   "description": "Manage Google Keep notes, checklists, and labels.",
+  "summary": "Manage Google Keep notes and checklists",
   "config": {
     "email": {
       "description": "Google account email address.",
