@@ -5,7 +5,8 @@
   "config": {
     "email": {
       "description": "Google account email address.",
-      "required": true
+      "required": true,
+      "secret": false
     },
     "oauth_token": {
       "description": "OAuth token obtained from the Google EmbeddedSetup page. See README for instructions.",
