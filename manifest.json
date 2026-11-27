@@ -6,7 +6,7 @@
     "email": {
       "description": "Google account email address.",
       "required": true,
-      "secret": false
+      "type": "text"
     },
     "oauth_token": {
       "description": "OAuth token obtained from the Google EmbeddedSetup page. See README for instructions.",
